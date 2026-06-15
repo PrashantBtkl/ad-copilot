@@ -1,0 +1,11 @@
+node_modules
+/build
+/.svelte-kit
+/data/*.db
+/data/*.db-*
+/data/generations/*
+!/data/generations/.gitkeep
+.env
+.env.*
+!.env.example
+.DS_Store
